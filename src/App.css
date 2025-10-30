@@ -1,0 +1,280 @@
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=MedievalSharp&family=UnifrakturMaguntia&display=swap');
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Cinzel', serif;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Ancient Parchment Background */
+.app::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    /* Parchment texture */
+    url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%239C92AC' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E"),
+    /* Ancient paper color with slight variations */
+    linear-gradient(135deg, #f5e8c8 0%, #e6d5b8 25%, #d4c0a1 50%, #c8b090 75%, #b89f7b 100%);
+  background-blend-mode: overlay;
+  z-index: -2;
+}
+
+/* Ancient script overlay pattern */
+.app::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    /* Hieroglyphic-like patterns */
+    radial-gradient(circle at 20% 80%, rgba(120, 90, 60, 0.1) 2%, transparent 5%),
+    radial-gradient(circle at 80% 20%, rgba(120, 90, 60, 0.1) 2%, transparent 5%),
+    radial-gradient(circle at 40% 40%, rgba(90, 70, 50, 0.1) 2%, transparent 5%),
+    radial-gradient(circle at 60% 60%, rgba(90, 70, 50, 0.1) 2%, transparent 5%);
+  background-size: 400px 400px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  background: linear-gradient(135deg, 
+    rgba(101, 67, 33, 0.9) 0%, 
+    rgba(139, 69, 19, 0.9) 50%, 
+    rgba(160, 82, 45, 0.9) 100%);
+  color: #f5e8c8;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 
+    0 8px 32px rgba(101, 67, 33, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -4px 0 rgba(0, 0, 0, 0.2);
+  border: 2px solid #8B4513;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ancient border effect */
+.app-header::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 1px solid rgba(245, 232, 200, 0.3);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 3.5em;
+  font-weight: 700;
+  font-family: 'UnifrakturMaguntia', cursive;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5),
+               0 0 20px rgba(245, 232, 200, 0.3);
+  letter-spacing: 2px;
+  background: linear-gradient(45deg, #f5e8c8, #d4c0a1, #f5e8c8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.app-header p {
+  margin: 15px 0 0 0;
+  opacity: 0.9;
+  font-size: 1.3em;
+  font-family: 'Cinzel', serif;
+  font-weight: 400;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  letter-spacing: 1px;
+}
+
+.tab-navigation {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+
+.tab-button {
+  padding: 16px 32px;
+  border: 2px solid #8B4513;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, #f5e8c8, #d4c0a1);
+  cursor: pointer;
+  font-size: 18px;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: #654321;
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.5);
+  box-shadow: 
+    0 4px 8px rgba(101, 67, 33, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  position: relative;
+  overflow: hidden;
+}
+
+.tab-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s;
+}
+
+.tab-button:hover::before {
+  left: 100%;
+}
+
+.tab-button.active {
+  background: linear-gradient(135deg, #8B4513, #A0522D);
+  color: #f5e8c8;
+  transform: translateY(-3px);
+  box-shadow: 
+    0 6px 20px rgba(139, 69, 19, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  border-color: #654321;
+}
+
+.app-main {
+  position: relative;
+  z-index: 1;
+}
+
+.results-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.image-container {
+   position: relative;
+  border-radius: 8px;
+  overflow:visible; 
+  box-shadow: 0 6px 20px rgba(101, 67, 33, 0.25);
+  border: 2px solid #8B4513;
+  background: #f8f0d5;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.processed-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #e8d9b8;
+  position: relative;
+  z-index: 1;
+}
+
+/* Vintage scroll effect for text areas */
+.vintage-scroll {
+  background: linear-gradient(135deg, #f5e8c8 0%, #e6d5b8 100%);
+  border: 2px solid #8B4513;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 
+    inset 0 0 20px rgba(101, 67, 33, 0.2),
+    0 8px 32px rgba(101, 67, 33, 0.3);
+  position: relative;
+}
+
+.vintage-scroll::before {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  border: 1px solid rgba(139, 69, 19, 0.2);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.offline-indicator {
+  background: linear-gradient(135deg, #8B4513, #A0522D);
+  color: #f5e8c8;
+  text-align: center;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  margin: 0 0 20px 0;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  border-bottom: 2px solid #654321;
+  box-shadow: 0 4px 12px rgba(101, 67, 33, 0.4);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .results-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .app-header h1 {
+    font-size: 2.5em;
+  }
+  
+  .tab-navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tab-button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* Animation for ancient feel */
+@keyframes parchmentFade {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.app-main > * {
+  animation: parchmentFade 0.8s ease-out;
+}
+
+/* Decorative ancient symbols */
+.decorative-symbol {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0.1;
+  color: #8B4513;
+  z-index: 0;
+}
+
+.symbol-1 { top: 10%; left: 5%; }
+.symbol-2 { top: 20%; right: 10%; }
+.symbol-3 { bottom: 30%; left: 15%; }
+.symbol-4 { bottom: 15%; right: 5%; }

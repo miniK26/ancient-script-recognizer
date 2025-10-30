@@ -1,0 +1,38 @@
+/* src/Components/ImageUpload/ImageUpload.css */
+.image-upload {
+  text-align: center;
+}
+
+.upload-area {
+  border: 3px dashed #8B4513;
+  border-radius: 15px;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f5e8c8, #e6d5b8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Cinzel', serif;
+}
+
+.upload-area:hover {
+  border-color: #654321;
+  background: linear-gradient(135deg, #e6d5b8, #d4c0a1);
+  box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+  transform: translateY(-2px);
+}
+
+.upload-content {
+  color: #654321;
+}
+
+.upload-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.upload-subtext {
+  font-size: 14px;
+  color: #8B4513;
+  margin-top: 10px;
+  font-style: italic;
+}
